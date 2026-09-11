@@ -287,13 +287,3 @@ The repository contains several CLI diagnostic and auditing scripts:
   *Verifies SMTP relay authentication and sends a verification test email.*
 
 ---
-
-## 🎓 Academic Context & License
-
-* **Course**: Desain Aplikasi Big Data (Big Data Application Design) - Semester 5
-* **Institution**: Universitas Sebelas Maret (UNS), Surakarta, Indonesia
-* **Repository Owner**: [Start-Z](https://github.com/Start-Z/UnScoot)
-* **License**: Open-source under the [MIT License](LICENSE).
-
----
-
